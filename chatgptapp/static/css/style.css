@@ -1,0 +1,43 @@
+
+h2{
+    color: red;
+}
+h2:hover{
+    color: blue;
+}
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: #258e25;
+    text-decoration: none;
+    font-size: 20px;
+       overflow: hidden;
+}
+li a:hover{
+    color: red;
+}
+
+li{
+    float: left;
+}
+
+li a {
+    padding: 15px;
+    display: block;
+}
+
+marquee{
+    background-color: red;
+    text-decoration: none;
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+    animation-direction: reverse;
+
+}
+
+marquee {
+    padding: 10px;
+    display: block;
+}

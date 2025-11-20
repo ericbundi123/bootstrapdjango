@@ -1,0 +1,32 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Home</title>
+</head>
+
+<h2>THE VIKINGS</h2>
+<body>
+<div class="marquee">
+    <h3><marquee behavior="scroll" direction="right">WELCOME TO KATTEGAT</marquee></h3>
+</div>
+<ul>
+    <li><a href="{% url 'home' %}">home</a></li>
+    <li><a href="{% url 'my_products' %}">products</a></li>
+    <li><a href="{% url 'my_contact' %}">contact</a></li>
+    <li><a href="{% url 'my_gallery' %}">gallery</a></li>
+    <li><a href="{% url 'my_services' %}">services</a></li>
+</ul>
+<br>
+<p>He is known from Old Norse poetry of the Viking Age, Icelandic sagas, and near-contemporary chronicles. According to traditional literature, Ragnar distinguished himself by conducting many raids against the British Isles and the Carolingian Empire during the 9th century. He also appears in Norse legends, and according to the legendary sagas Tale of Ragnar's Sons and a Saga about Certain Ancient Kings,[4] Ragnar Lodbrok's father has been given as the legendary king of the Swedes, Sigurd Ring.[5][6]</p>
+<img src="{% static 'images/ragna.jpeg' %}" alt="" width="300" height="300">
+<img src="{% static 'images/bjorn.jpeg' %}" alt="" width="300" height="300">
+<img src="{% static 'images/floki.jpeg' %}" alt="" width="300" height="300">
+</body>
+</html>
+
